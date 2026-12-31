@@ -2,6 +2,7 @@ CREATE DATABASE Ecommerce;
 USE Ecommerce;
 CREATE TABLE users
 (
+   
     id         INT PRIMARY KEY AUTO_INCREMENT,
     user_name  VARCHAR(30) UNIQUE NOT NULL,
     password   VARCHAR(50) NOT NULL ,
@@ -14,6 +15,7 @@ CREATE TABLE users
 
 CREATE TABLE categories
 (
+    
     id   INT PRIMARY KEY AUTO_INCREMENT,
     name VARCHAR(20) UNIQUE NOT NULL
 
@@ -21,6 +23,7 @@ CREATE TABLE categories
 
 CREATE TABLE products
 (
+    
     id          INT PRIMARY KEY AUTO_INCREMENT,
     name        VARCHAR(50)    NOT NULL,
     price       DECIMAL(10, 2) NOT NULL CHECK ( price > 0 ),
@@ -31,6 +34,7 @@ CREATE TABLE products
 
 CREATE TABLE orders
 (
+    
     id          INT PRIMARY KEY AUTO_INCREMENT,
     user_id     INT NOT NULL,
     product_id  INT NOT NULL,
